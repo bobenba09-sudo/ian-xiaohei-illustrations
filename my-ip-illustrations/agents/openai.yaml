@@ -1,0 +1,4 @@
+interface:
+  display_name: "我的 IP 正文配图"
+  short_description: "用本人固定形象生成黑色素描、纯白底的怪诞中文正文配图"
+  default_prompt: "Use $my-ip-illustrations 为这篇中文文章设计并生成几张带有我的人物 IP 的黑色素描白底正文配图。"
